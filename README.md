@@ -1,6 +1,6 @@
-# My Vite React TypeScript App
+# My Vite React App
 
-This project is a React application bootstrapped with Vite and TypeScript. It serves as a template for building modern web applications with a fast development experience.
+This project is a React application bootstrapped with Vite and Javascript. It serves as a template for building modern web applications with a fast development experience.
 
 ## Features
 
